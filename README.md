@@ -1,4 +1,4 @@
-# YouTube Live Transcribe — User Manual
+# YouTube Live Transcribe
 
 ## What It Does
 
@@ -172,6 +172,7 @@ by ffmpeg, and played by the browser's native `<video>` element.
 | `YouTubeLiveTranscribe.py` | Core logic — model loading, audio capture, transcription |
 | `templates/index.html` | Browser UI (served by Flask) |
 | `requirements.txt` | Python dependencies |
+| `README.md` | This file |
 
 ---
 
